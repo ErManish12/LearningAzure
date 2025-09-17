@@ -1,0 +1,61 @@
+﻿@page
+@model CRMProvider.Pages.Authenticate.AccessDeniedModel
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Access Denied</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .lock-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .go-back {
+            background-color: #3f51b5;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+            .go-back:hover {
+                background-color: #303f9f;
+            }
+    </style>
+</head>
+<body>
+    <div class="lock-icon">🔒</div>
+    <h1>Access denied</h1>
+    <p>You do not have permission to view the Administration page</p>
+    <a href="/Index" class="go-back">GO BACK</a>
+    <p style="margin-top: 15px;">Contact your account administrator for more information.</p>
+</body>
+</html>

@@ -1,0 +1,17 @@
+D:\CRMProvider\ApplicationLayer\bin\Release\net8.0\ApplicationLayer.deps.json
+D:\CRMProvider\ApplicationLayer\bin\Release\net8.0\ApplicationLayer.dll
+D:\CRMProvider\ApplicationLayer\bin\Release\net8.0\ApplicationLayer.pdb
+D:\CRMProvider\ApplicationLayer\bin\Release\net8.0\DataAccessLayer.dll
+D:\CRMProvider\ApplicationLayer\bin\Release\net8.0\Infrastructure.dll
+D:\CRMProvider\ApplicationLayer\bin\Release\net8.0\DataAccessLayer.pdb
+D:\CRMProvider\ApplicationLayer\bin\Release\net8.0\Infrastructure.pdb
+D:\CRMProvider\ApplicationLayer\obj\Release\net8.0\ApplicationLayer.csproj.AssemblyReference.cache
+D:\CRMProvider\ApplicationLayer\obj\Release\net8.0\ApplicationLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\CRMProvider\ApplicationLayer\obj\Release\net8.0\ApplicationLayer.AssemblyInfoInputs.cache
+D:\CRMProvider\ApplicationLayer\obj\Release\net8.0\ApplicationLayer.AssemblyInfo.cs
+D:\CRMProvider\ApplicationLayer\obj\Release\net8.0\ApplicationLayer.csproj.CoreCompileInputs.cache
+D:\CRMProvider\ApplicationLayer\obj\Release\net8.0\Applicat.033E422A.Up2Date
+D:\CRMProvider\ApplicationLayer\obj\Release\net8.0\ApplicationLayer.dll
+D:\CRMProvider\ApplicationLayer\obj\Release\net8.0\refint\ApplicationLayer.dll
+D:\CRMProvider\ApplicationLayer\obj\Release\net8.0\ApplicationLayer.pdb
+D:\CRMProvider\ApplicationLayer\obj\Release\net8.0\ref\ApplicationLayer.dll

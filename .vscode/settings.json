@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/cc3c2e84-94f3-496b-a1db-a9bfbc16b2d9/resourceGroups/az-resource/providers/Microsoft.Web/sites/myfirstAzureapp/slots/subscriptions/cc3c2e84-94f3-496b-a1db-a9bfbc16b2d9/resourceGroups/az-resource/providers/Microsoft.Web/sites/myfirstazureapp/slots/staging",
+    "appService.deploySubpath": "."
+}

@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CRMProvider\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F17DCB9E-F5F5-4485-8803-684E8BC78720}|CRMProvider\\CRMProvider.csproj|d:\\crmprovider\\crmprovider\\pages\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F17DCB9E-F5F5-4485-8803-684E8BC78720}|CRMProvider\\CRMProvider.csproj|solutionrelative:crmprovider\\pages\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17DCB9E-F5F5-4485-8803-684E8BC78720}|CRMProvider\\CRMProvider.csproj|d:\\crmprovider\\crmprovider\\pages\\admin\\dashboard.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F17DCB9E-F5F5-4485-8803-684E8BC78720}|CRMProvider\\CRMProvider.csproj|solutionrelative:crmprovider\\pages\\admin\\dashboard.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17DCB9E-F5F5-4485-8803-684E8BC78720}|CRMProvider\\CRMProvider.csproj|d:\\crmprovider\\crmprovider\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F17DCB9E-F5F5-4485-8803-684E8BC78720}|CRMProvider\\CRMProvider.csproj|solutionrelative:crmprovider\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17DCB9E-F5F5-4485-8803-684E8BC78720}|CRMProvider\\CRMProvider.csproj|d:\\crmprovider\\crmprovider\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F17DCB9E-F5F5-4485-8803-684E8BC78720}|CRMProvider\\CRMProvider.csproj|solutionrelative:crmprovider\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{520CE9B2-FF1B-409D-A2F8-FE109E012421}|ApplicationLayer\\ApplicationLayer.csproj|d:\\crmprovider\\applicationlayer\\services\\providerservice\\providerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{520CE9B2-FF1B-409D-A2F8-FE109E012421}|ApplicationLayer\\ApplicationLayer.csproj|solutionrelative:applicationlayer\\services\\providerservice\\providerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17DCB9E-F5F5-4485-8803-684E8BC78720}|CRMProvider\\CRMProvider.csproj|d:\\crmprovider\\crmprovider\\pages\\authenticate\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F17DCB9E-F5F5-4485-8803-684E8BC78720}|CRMProvider\\CRMProvider.csproj|solutionrelative:crmprovider\\pages\\authenticate\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProviderService.cs",
+              "DocumentMoniker": "D:\\CRMProvider\\ApplicationLayer\\Services\\ProviderService\\ProviderService.cs",
+              "RelativeDocumentMoniker": "ApplicationLayer\\Services\\ProviderService\\ProviderService.cs",
+              "ToolTip": "D:\\CRMProvider\\ApplicationLayer\\Services\\ProviderService\\ProviderService.cs",
+              "RelativeToolTip": "ApplicationLayer\\Services\\ProviderService\\ProviderService.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAwEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T15:19:39.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "D:\\CRMProvider\\CRMProvider\\Pages\\Authenticate\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "CRMProvider\\Pages\\Authenticate\\Logout.cshtml.cs",
+              "ToolTip": "D:\\CRMProvider\\CRMProvider\\Pages\\Authenticate\\Logout.cshtml.cs",
+              "RelativeToolTip": "CRMProvider\\Pages\\Authenticate\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:51:44.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dashboard.cshtml.cs",
+              "DocumentMoniker": "D:\\CRMProvider\\CRMProvider\\Pages\\Admin\\Dashboard.cshtml.cs",
+              "RelativeDocumentMoniker": "CRMProvider\\Pages\\Admin\\Dashboard.cshtml.cs",
+              "ToolTip": "D:\\CRMProvider\\CRMProvider\\Pages\\Admin\\Dashboard.cshtml.cs",
+              "RelativeToolTip": "CRMProvider\\Pages\\Admin\\Dashboard.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAASwBAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:26:35.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\CRMProvider\\CRMProvider\\Pages\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "CRMProvider\\Pages\\Admin\\Dashboard.cshtml",
+              "ToolTip": "D:\\CRMProvider\\CRMProvider\\Pages\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "CRMProvider\\Pages\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T11:26:31.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\CRMProvider\\CRMProvider\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "CRMProvider\\Pages\\Index.cshtml.cs",
+              "ToolTip": "D:\\CRMProvider\\CRMProvider\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "CRMProvider\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAzwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:24:21.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CRMProvider\\CRMProvider\\Program.cs",
+              "RelativeDocumentMoniker": "CRMProvider\\Program.cs",
+              "ToolTip": "D:\\CRMProvider\\CRMProvider\\Program.cs",
+              "RelativeToolTip": "CRMProvider\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:19:54.785Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

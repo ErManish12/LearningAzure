@@ -1,0 +1,12 @@
+D:\CRMProvider\DataAccessLayer\bin\Release\net8.0\DataAccessLayer.deps.json
+D:\CRMProvider\DataAccessLayer\bin\Release\net8.0\DataAccessLayer.dll
+D:\CRMProvider\DataAccessLayer\bin\Release\net8.0\DataAccessLayer.pdb
+D:\CRMProvider\DataAccessLayer\obj\Release\net8.0\DataAccessLayer.csproj.AssemblyReference.cache
+D:\CRMProvider\DataAccessLayer\obj\Release\net8.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\CRMProvider\DataAccessLayer\obj\Release\net8.0\DataAccessLayer.AssemblyInfoInputs.cache
+D:\CRMProvider\DataAccessLayer\obj\Release\net8.0\DataAccessLayer.AssemblyInfo.cs
+D:\CRMProvider\DataAccessLayer\obj\Release\net8.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+D:\CRMProvider\DataAccessLayer\obj\Release\net8.0\DataAccessLayer.dll
+D:\CRMProvider\DataAccessLayer\obj\Release\net8.0\refint\DataAccessLayer.dll
+D:\CRMProvider\DataAccessLayer\obj\Release\net8.0\DataAccessLayer.pdb
+D:\CRMProvider\DataAccessLayer\obj\Release\net8.0\ref\DataAccessLayer.dll

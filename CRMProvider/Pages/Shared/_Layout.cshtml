@@ -1,0 +1,88 @@
+﻿@inject Microsoft.AspNetCore.Http.IHttpContextAccessor HttpContextAccessor;
+@using Microsoft.AspNetCore.Http;
+@{
+    var fullName = HttpContextAccessor.HttpContext?.Session.GetString("FullName");
+    var role = HttpContextAccessor.HttpContext?.Session.GetString("UserRole");
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    
+    <link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link href="~/lib/datatables/datatables.min.css" rel="stylesheet" />
+    <link href="~/lib/font-awesome/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="~/style/layoutsheet.css" asp-append-version="true" />
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/lib/datatables/datatables.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">
+            <img src="~/images/exl-logo.png" />
+            <span class="project_name">Credentialing Workflow Management Tool</span>
+        </div>
+        <div class="user-info dropdown">
+            <img src="https://www.w3schools.com/howto/img_avatar2.png" alt="User">
+            <span class="dropdown-toggle" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false" style="font-size: 14px;">@($"Welcome - {fullName} ({role})")</span>
+            <ul class="dropdown-menu dropdown-menu-end shadow" aria-labelledby="userDropdown" style="min-width: 200px;">
+                <li><a class="dropdown-item" href="/Account/ChangePassword">Change Password</a></li>
+                <li>
+                    <form method="post" asp-page="/Authenticate/Logout" style="display:inline;">
+                        <button type="submit" class="dropdown-item bg-transparent border-0">Logout</button>
+                    </form>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="layout">
+        <!-- Sidebar -->
+        <nav id="sidebar" class="sidebar collapsed">
+            <div class="collapseIcon">
+                <button class="btn btn-sm" onclick="toggleSidebar()"><span class="material-icons">menu</span></button>
+            </div>
+            <ul class="nav flex-column">
+                <li class="nav-item"><a class="nav-link active" href="#" title="Dashboard"><span class="material-icons">dashboard</span><span class="text"> Dashboard</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="#" title="Report"><span class="material-icons">bar_chart</span><span class="text"> Report</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="#" title="User List"><span class="material-icons">group</span><span class="text"> User List</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="#" title="Assign Agent"><span class="material-icons">assignment_ind</span><span class="text"> Assign Agent</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="#" title="Charts"><span class="material-icons">pie_chart</span><span class="text"> Charts</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="#" title="QA Allocation"><span class="material-icons">checklist</span><span class="text"> QA Allocation</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="#" title="Template"><span class="material-icons">description</span><span class="text"> Template</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="#" title="Application Status"><span class="material-icons">task</span><span class="text"> Application Status</span></a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            @RenderBody()
+        </main>
+
+    </div>
+   @*  <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - CRMProvider - <a asp-area="" asp-page="/Privacy">Privacy</a>
+        </div>
+    </footer> *@
+
+    @* <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script> *@
+   
+
+    @await RenderSectionAsync("Scripts", required: false)
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            sidebar.classList.toggle('collapsed');
+        }
+    </script>
+</body>
+</html>

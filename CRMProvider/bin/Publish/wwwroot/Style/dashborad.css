@@ -1,0 +1,184 @@
+﻿div#providerTable_wrapper {
+    padding: 0 0 0 0;
+}
+
+.upload-button {
+    margin-bottom: 1rem;
+}
+
+.modal-content {
+    border-radius: 10px;
+}
+
+.summary-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.summary-card {
+    background-color: var(--white-bg);
+    border-left: 5px solid var(--primary-orange);
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.58);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.material-icons.past-due {
+    color: var(--bloodred-mix);
+}
+
+.material-icons.due-0-5 {
+    color: var(--red-mix);
+}
+
+.material-icons.due-6-10 {
+    color: var(--amber-mix);
+}
+
+.material-icons.due-15 {
+    color: var(--green-mix);
+}
+
+.summary-card .material-icons {
+    font-size: 32px;
+}
+
+.summary-card:hover {
+    transform: scale(1.02);
+    transition: transform 0.2s ease;
+}
+
+.upload-box {
+    margin-bottom: 6px;
+}
+
+    .upload-box input[type="file"] {
+        width: auto;
+    }
+
+.row-color-0 {
+    background-color: #cbebbe !important;
+}
+
+.row-color-1 {
+    background-color: #f3e5be !important;
+}
+
+.row-color-default {
+    background-color: #f5c5c5 !important;
+}
+
+/* Blood Red */
+.row-color-BloodRed {
+    background-color: #ef5866 !important;
+    color: white !important;
+}
+
+.bullet {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.table-Style thead tr {
+    background-color: #005071;
+    color: #fff;
+    height: 40px;
+    text-align: center;
+}
+
+.table-Style tbody tr {
+    height: 40px;
+    text-align: left;
+}
+
+    .table-Style tbody tr td {
+        padding: 0 10px;
+    }
+
+        .table-Style tbody tr td i {
+            color: var(--primary-orange)
+        }
+
+.dashboard-table thead {
+    background: #003366;
+    color: white;
+}
+
+.dashboard-table tbody tr:hover {
+    background: #f5faff;
+}
+
+.dashboard-table td,
+table th {
+    vertical-align: middle;
+}
+
+.toolbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    margin-top: 25px;
+}
+
+.toolbar-left,
+.toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+    .toolbar-left button {
+        font-size: 13px;
+        width: 130px;
+    }
+    .toolbar-left label, .toolbar-right label {
+        font-size: 13px;
+        margin-bottom: unset;
+    }
+
+    .toolbar-left select,
+    .appSubmitDate {
+        font-size: 13px;
+        width: 190px;
+    }
+
+    .toolbar-right .search {
+        font-size: 13px;
+        width: 180px;
+    }
+
+.pagination-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+
+.page-link.active {
+    background-color: #0d6efd; /* Bootstrap primary */
+    border-color: #0d6efd;
+    color: #fff;
+}
+
+

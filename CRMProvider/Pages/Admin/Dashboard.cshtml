@@ -1,0 +1,167 @@
+﻿@page
+@model CRMProvider.Pages.Admin.DashboardModel
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+<link href="~/style/dashborad.css" rel="stylesheet" />
+
+<div class="justify-content-between align-items-center content-header">
+    <h4 class="fw-semibold text-dark">Provider List- Version 1</h4>
+</div>
+<hr />
+<!-- Summary cards -->
+<div class="summary-wrapper">
+    <div class="summary-card" onclick="filterTable('Past Due')">
+        <div>
+            <h5>@Model.PastDueCount</h5>
+            <div>Past Due</div>
+        </div>
+        <span class="material-icons past-due">error</span>
+    </div>
+    <div class="summary-card" onclick="filterTable('Due in 0-5 Days')">
+        <div>
+            <h5>@Model.Due0to5Count</h5>
+            <div>Due in 0–5 Days</div>
+        </div>
+        <span class="material-icons due-0-5">schedule</span>
+    </div>
+    <div class="summary-card" onclick="filterTable('Due in 6-10 Days')">
+        <div>
+            <h5>@Model.Due6to10Count</h5>
+            <div>Due in 6–10 Days</div>
+        </div>
+        <span class="material-icons due-6-10">event</span>
+    </div>
+    <div class="summary-card" onclick="filterTable('Due in 11-15 Days')">
+        <div>
+            <h5>@Model.Due11to15Count</h5>
+            <div>Due in 11–15 Days</div>
+        </div>
+        <span class="material-icons due-15">task_alt</span>
+    </div>
+    <div class="summary-card" onclick="filterTable('Other Status')">
+        <div>
+            <div>Other Status</div>
+        </div>
+        <span class="material-icons other-status">check_circle</span>
+    </div>
+</div>
+
+<!-- Provider Table -->
+<div class="table-section">
+    <!-- File Upload and Search -->
+
+    <div class="toolbar-container">
+        <div class="toolbar-left">
+            <div>
+                <label for="filterType" class="form-label"></label>
+                <button class="form-control provider-btn" onclick="exportExcel()">Export Excel</button>
+            </div>
+            <div>
+                <label for="filterType" class="form-label">Provider Type <i class="fa fa-filter" aria-hidden="true"></i></label>
+                <select id="filterType" class="form-select" onchange="filterTable()">
+                    <option value="">All</option>
+                </select>
+            </div>
+            <div>
+                <label for="filterStatus" class="form-label">Application Status <i class="fa fa-filter" aria-hidden="true"></i></label>
+                <select id="filterStatus" class="form-select" onchange="filterTable()">
+                    <option value="">All</option>
+                </select>
+            </div>
+            <div>
+                <label for="filterUser" class="form-label">User Agent <i class="fa fa-filter" aria-hidden="true"></i></label>
+                <select id="filterUser" class="form-select" onchange="filterTable()">
+                    <option value="">All</option>
+                </select>
+            </div>
+            <div>
+                <label for="searchDate" class="form-label">Application Submit Date <i class="fa fa-filter" aria-hidden="true"></i></label>
+                <input type="text" id="searchDate" class="form-control appSubmitDate">
+            </div>
+        </div>
+        <div class="toolbar-right">
+            <div>
+                <label for="searchDate" class="form-label">Search:</label>
+                <input type="text" id="search" class="form-control search" placeholder="Search"
+                       onkeyup="searchTable()" />
+            </div>
+        </div>
+    </div>
+    <div class="table-wrapper" width="100%">
+        <table id="providerTable" class="table-bordered display nowrap table-Style" style="width:100%; font-size:12px;">
+            <thead class="table-secondary" style="text-align: center;">
+                <tr>
+                    <th>Provider Name</th>
+                    <th>Provider NPI</th>
+                    <th>Provider Type</th>
+                    <th>Application Status</th>
+                    <th>Provider Contact</th>
+                    <th>Provider Email</th>
+                    <th>Application Submit Date</th>
+                    <th>Allocation Date</th>
+                    <th>User</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var provider in Model.Providers)
+                {
+                    <tr data-status="@provider.Status">
+                        <td>@provider.ProviderName</td>
+                        <td>@provider.ProviderNPI</td>
+                        <td>@provider.ProviderType</td>
+                        <td><span class="bullet" style="background-color:@GetRowColor(provider.Status)"></span> @provider.ApplicationStatus</td>
+                        <td>@provider.ProviderContact</td>
+                        <td>@provider.ProviderEmailID</td>
+                        <td>@provider.ProviderApplicationSubmitDate</td>
+                        <td>@provider.AllocationDate</td>
+                        <td>@provider.User</td>
+                        <td><a href="#"><i class="fas fa-eye"></i></a></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        <div class="pagination-wrapper">
+            <div id="entryRange">
+            </div>
+            <nav aria-label="Page navigation">
+                <ul class="pagination" id="paginationNav">
+                    <li class="page-item">
+                        <a class="page-link" href="#" aria-label="Previous">
+                            <span aria-hidden="true">&laquo;</span>
+                        </a>
+                    </li>
+                    @for (int i = 1; i <= Model.TotalPages; i++)
+                    {
+                        <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+                            <a class="page-link" asp-page="./Dashboard" asp-route-pageNumber="@i">@i</a>
+                        </li>
+                    }
+                    <li class="page-item">
+                        <a class="page-link" href="" aria-label="Next">
+                            <span aria-hidden="true">&raquo;</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+<script src="~/scripts/dashboard.js"></script>
+
+@functions {
+    public string GetRowColor(string status)
+    {
+        return status switch
+        {
+            "Past Due" => "var(--bloodred-mix)",
+            "Due in 0-5 Days" => "var(--red-mix)",
+            "Due in 6-10 Days" => "var(--amber-mix)",
+            "Due in 11-15 Days" => "var(--green-mix)",
+            _ => "transparent"
+        };
+    }
+}
